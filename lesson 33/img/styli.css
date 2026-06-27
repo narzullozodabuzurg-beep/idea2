@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+}
+
+.poiuytrewq{
+    background-image: url(./img/uuuuuu.jfif);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.logo{
+    font-family: fantasy;
+}
+
+.contenet{
+   margin-top: 20px;
+}
+
+.btn{
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-family: cursive;
+}
+
+.gg{
+    font-family: fantasy;
+    font-size: 80px;
+}
+
+.h1{
+    font-family: fantasy;
+    font-size: 80px; 
+}
+
+.pp{
+    width: 50%;
+}
+
+.butn{
+    padding: 30px 30px;
+    border-radius: 8px;
+}
+
+.btny{
+    padding: 30px 30px;
+    border-radius: 8px;
+}
+
+.btnho{
+    margin-top: 40px;
+}
+
+.contener{
+    padding: 150px;
+}
+
+.img{
+    border-radius: 20px;
+    margin-top: -600px;
+    margin-left: 1200px;
+}
+
+.h11{
+    font-family: fantasy;
+}
+
+.pop{
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+.kjn{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 200px;
+    background-color: rgb(240, 240, 255); 
+    align-items: center;
+    padding: 40px;
+}
+
+.ww{
+    width: 60%;
+    font-size: 20px;
+}
+
+.tre{
+    border-radius: 10px;
+    color: blue;
+    font-size: 18px;
+    padding: 10px 15px;
+    font-family: serif;
+}
+
+.wq{
+    width: 20%;
+    border-radius: 10px;
+    margin-top: -100px;
+    margin-left: 320px;
+}
+
+.wer{
+    margin-top: 100px;
+}
+
+.fdsa{
+    width: 20%;
+    border-radius: 10px;
+}
+
+.tt{
+    width: 40%;
+}
+
+.dsa{
+    align-items: center;
+    justify-content: space-around;
+}
+
+.hhhdg{
+    margin-top: 90px;
+}
+
+.glavni{
+    background-image: url(./img/popi.jfif);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+.plm{
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+
+.rr{
+    border-radius: 10px;
+    border: 1px;
+    background-color: rgb(6, 6, 205);
+    color: white;
+    padding: 10px 15px;
+    font-size: 20px;
+}
+
+.uu{
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 25px;
+}
+
+.uyt{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.ff{
+    margin-top: 200px;
+}
